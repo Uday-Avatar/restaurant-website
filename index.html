@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rishi &amp; Trilok's Restaurant — Fine Dining</title>
+    <meta name="description" content="Rishi &amp; Trilok's Restaurant is a fine dining experience blending seasonal ingredients with timeless techniques. Reserve your table today.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-monogram"><span class="mono-r">R</span><span class="mono-t">T</span></span>
+                <span class="logo-text"><span class="logo-accent">Rishi</span> & Trilok's</span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#ambiance">Ambiance</a></li>
+                <li><a href="#reservations">Reservations</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-bg">
+            <img src="images/hero-dish.png" alt="Signature dish at Rishi & Trilok's Restaurant" class="hero-img">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <p class="hero-tagline animate-fade-up">Est. 2018 — Fine Dining</p>
+            <h1 class="hero-title animate-fade-up delay-1">
+                Where Fire Meets<br><span class="text-accent">Flavor</span>
+            </h1>
+            <p class="hero-subtitle animate-fade-up delay-2">
+                A culinary journey through seasonal ingredients, open-flame techniques, and timeless craft.
+            </p>
+            <div class="hero-actions animate-fade-up delay-3">
+                <a href="#reservations" class="btn btn-primary" id="cta-reserve">Reserve a Table</a>
+                <a href="#menu" class="btn btn-outline" id="cta-menu">View Menu</a>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator animate-fade-up delay-4">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image reveal">
+                    <img src="images/chef.png" alt="Chef Marcus Rivera" class="img-cover">
+                    <div class="about-image-badge">
+                        <span class="badge-number">15+</span>
+                        <span class="badge-text">Years of Excellence</span>
+                    </div>
+                </div>
+                <div class="about-content reveal">
+                    <p class="section-label">Our Story</p>
+                    <h2 class="section-title">Crafted with <span class="text-accent">Passion</span></h2>
+                    <p class="about-text">
+                        Born from Chef Marcus Rivera's vision to celebrate the primal art of open-flame cooking, 
+                        Rishi & Trilok's Restaurant has been a destination for those who appreciate food as an experience. 
+                        Every dish tells a story — of heritage, of seasonality, of the relentless pursuit of perfection.
+                    </p>
+                    <p class="about-text">
+                        We source from local farms within 50 miles, age our meats in-house, and bake our bread 
+                        fresh each morning. This isn't just dinner — it's a memory in the making.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number" data-target="50">0</span><span class="stat-suffix">+</span>
+                            <span class="stat-label">Local Farm Partners</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-target="12">0</span><span class="stat-suffix">K</span>
+                            <span class="stat-label">Guests Served Yearly</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-target="4">0</span><span class="stat-suffix">.8★</span>
+                            <span class="stat-label">Average Rating</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu section">
+        <div class="container">
+            <div class="section-header reveal">
+                <p class="section-label">Our Menu</p>
+                <h2 class="section-title">Seasonal <span class="text-accent">Selections</span></h2>
+                <p class="section-subtitle">Each dish is crafted with intention — a harmony of flame, earth, and sea.</p>
+            </div>
+
+            <div class="menu-tabs reveal" id="menu-tabs">
+                <button class="menu-tab active" data-tab="starters">Starters</button>
+                <button class="menu-tab" data-tab="mains">Mains</button>
+                <button class="menu-tab" data-tab="desserts">Desserts</button>
+            </div>
+
+            <div class="menu-content">
+                <!-- Starters -->
+                <div class="menu-panel active" id="panel-starters">
+                    <div class="menu-grid">
+                        <div class="menu-card reveal">
+                            <div class="menu-card-img">
+                                <img src="images/pasta.png" alt="Burrata & Heirloom Tomato">
+                            </div>
+                            <div class="menu-card-body">
+                                <div class="menu-card-header">
+                                    <h3>Burrata & Heirloom Tomato</h3>
+                                    <span class="menu-price">$18</span>
+                                </div>
+                                <p>Creamy burrata, vine-ripened tomatoes, aged balsamic, micro basil, olive oil crumble.</p>
+                                <div class="menu-tags">
+                                    <span class="tag">Vegetarian</span>
+                                    <span class="tag">Seasonal</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-card reveal">
+                            <div class="menu-card-img">
+                                <img src="images/steak.png" alt="Seared Scallops">
+                            </div>
+                            <div class="menu-card-body">
+                                <div class="menu-card-header">
+                                    <h3>Seared Scallops</h3>
+                                    <span class="menu-price">$24</span>
+                                </div>
+                                <p>Pan-seared diver scallops, cauliflower purée, brown butter, crispy capers, lemon zest.</p>
+                                <div class="menu-tags">
+                                    <span class="tag">Chef's Pick</span>
+                                    <span class="tag">Gluten-Free</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-card reveal">
+                            <div class="menu-card-img">
+                                <img src="images/dessert.png" alt="Wagyu Tartare">
+                            </div>
+                            <div class="menu-card-body">
+                                <div class="menu-card-header">
+                                    <h3>Wagyu Tartare</h3>
+                                    <span class="menu-price">$28</span>
+                                </div>
+                                <p>Hand-cut wagyu, quail egg yolk, shallot, cornichon, truffle aioli, sourdough crisps.</p>
+                                <div class="menu-tags">
+                                    <span class="tag">Signature</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mains -->
+                <div class="menu-panel" id="panel-mains">
+                    <div class="menu-grid">
+                        <div class="menu-card reveal">
+                            <div class="menu-card-img">
+                                <img src="images/steak.png" alt="Dry-Aged Ribeye">
+                            </div>
+                            <div class="menu-card-body">
+                                <div class="menu-card-header">
+                                    <h3>Dry-Aged Ribeye</h3>
+                                    <span class="menu-price">$62</span>
+                                </div>
+                                <p>45-day dry-aged ribeye, bone marrow butter, charred broccolini, roasted garlic jus.</p>
+                                <div class="menu-tags">
+                                    <span class="tag">Signature</span>
+                                    <span class="tag">Gluten-Free</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-card reveal">
+                            <div class="menu-card-img">
+                                <img src="images/pasta.png" alt="Lobster Tagliatelle">
+                            </div>
+                            <div class="menu-card-body">
+                                <div class="menu-card-header">
+                                    <h3>Lobster Tagliatelle</h3>
+                                    <span class="menu-price">$48</span>
+                                </div>
+                                <p>Hand-rolled pasta, butter-poached lobster, saffron cream, Parmigiano, fresh chervil.</p>
+                                <div class="menu-tags">
+                                    <span class="tag">Chef's Pick</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-card reveal">
+                            <div class="menu-card-img">
+                                <img src="images/hero-dish.png" alt="Pan-Roasted Duck">
+                            </div>
+                            <div class="menu-card-body">
+                                <div class="menu-card-header">
+                                    <h3>Pan-Roasted Duck</h3>
+                                    <span class="menu-price">$52</span>
+                                </div>
+                                <p>Crispy skin duck breast, cherry gastrique, roasted root vegetables, duck fat potatoes.</p>
+                                <div class="menu-tags">
+                                    <span class="tag">Seasonal</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Desserts -->
+                <div class="menu-panel" id="panel-desserts">
+                    <div class="menu-grid">
+                        <div class="menu-card reveal">
+                            <div class="menu-card-img">
+                                <img src="images/dessert.png" alt="Dark Chocolate Fondant">
+                            </div>
+                            <div class="menu-card-body">
+                                <div class="menu-card-header">
+                                    <h3>Dark Chocolate Fondant</h3>
+                                    <span class="menu-price">$16</span>
+                                </div>
+                                <p>Valrhona chocolate, molten center, gold leaf, vanilla bean ice cream, cocoa tuile.</p>
+                                <div class="menu-tags">
+                                    <span class="tag">Signature</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-card reveal">
+                            <div class="menu-card-img">
+                                <img src="images/pasta.png" alt="Crème Brûlée">
+                            </div>
+                            <div class="menu-card-body">
+                                <div class="menu-card-header">
+                                    <h3>Crème Brûlée</h3>
+                                    <span class="menu-price">$14</span>
+                                </div>
+                                <p>Tahitian vanilla custard, torched sugar crust, fresh seasonal berries, shortbread.</p>
+                                <div class="menu-tags">
+                                    <span class="tag">Classic</span>
+                                    <span class="tag">Vegetarian</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="menu-card reveal">
+                            <div class="menu-card-img">
+                                <img src="images/hero-dish.png" alt="Citrus Panna Cotta">
+                            </div>
+                            <div class="menu-card-body">
+                                <div class="menu-card-header">
+                                    <h3>Citrus Panna Cotta</h3>
+                                    <span class="menu-price">$15</span>
+                                </div>
+                                <p>Meyer lemon panna cotta, blood orange gel, candied citrus peel, pistachio crumble.</p>
+                                <div class="menu-tags">
+                                    <span class="tag">Gluten-Free</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ambiance Section -->
+    <section id="ambiance" class="ambiance section">
+        <div class="container">
+            <div class="section-header reveal">
+                <p class="section-label">The Experience</p>
+                <h2 class="section-title">An Atmosphere of <span class="text-accent">Warmth</span></h2>
+                <p class="section-subtitle">Candlelit tables, exposed brick, and the soft crackle of our open hearth.</p>
+            </div>
+            <div class="ambiance-gallery reveal">
+                <div class="gallery-item gallery-large">
+                    <img src="images/interior.png" alt="Restaurant dining room interior">
+                    <div class="gallery-overlay">
+                        <span>The Dining Room</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/hero-dish.png" alt="Chef plating a dish">
+                    <div class="gallery-overlay">
+                        <span>The Kitchen</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/steak.png" alt="Wine cellar selection">
+                    <div class="gallery-overlay">
+                        <span>Open Flame</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/dessert.png" alt="Bar area">
+                    <div class="gallery-overlay">
+                        <span>The Craft</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials section">
+        <div class="container">
+            <div class="testimonial-track" id="testimonial-track">
+                <div class="testimonial-card active">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <blockquote>"An extraordinary evening from start to finish. The dry-aged ribeye was the best steak I've ever had. The ambiance is unmatched."</blockquote>
+                    <cite>— Sarah M., New York Times</cite>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <blockquote>"Chef Rivera's open-flame technique creates flavors I've never experienced. This restaurant is a revelation."</blockquote>
+                    <cite>— James L., Food & Wine</cite>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <blockquote>"Every detail is considered — from the hand-thrown ceramics to the wine pairings. Rishi & Trilok's Restaurant is a masterclass in hospitality."</blockquote>
+                    <cite>— Elena P., Michelin Guide</cite>
+                </div>
+            </div>
+            <div class="testimonial-dots" id="testimonial-dots">
+                <button class="dot active" data-index="0" aria-label="Testimonial 1"></button>
+                <button class="dot" data-index="1" aria-label="Testimonial 2"></button>
+                <button class="dot" data-index="2" aria-label="Testimonial 3"></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservations Section -->
+    <section id="reservations" class="reservations section">
+        <div class="container">
+            <div class="reservation-grid">
+                <div class="reservation-info reveal">
+                    <p class="section-label">Book Your Table</p>
+                    <h2 class="section-title">Make a <span class="text-accent">Reservation</span></h2>
+                    <p class="reservation-text">
+                        Join us for an unforgettable dining experience. We recommend booking 
+                        at least one week in advance for weekend evenings.
+                    </p>
+                    <div class="reservation-details">
+                        <div class="detail-item">
+                            <div class="detail-icon">🕐</div>
+                            <div>
+                                <strong>Hours</strong>
+                                <p>Tue – Thu: 5:30 PM – 10:00 PM<br>Fri – Sat: 5:30 PM – 11:00 PM<br>Sun: 5:00 PM – 9:00 PM</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-icon">📍</div>
+                            <div>
+                                <strong>Location</strong>
+                                <p>247 Oak Street<br>Brooklyn, NY 11201</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-icon">📞</div>
+                            <div>
+                                <strong>Phone</strong>
+                                <p>(718) 555-0142</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="reservation-form-wrapper reveal">
+                    <form class="reservation-form" id="reservation-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="res-name">Full Name</label>
+                                <input type="text" id="res-name" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="res-email">Email</label>
+                                <input type="email" id="res-email" placeholder="john@example.com" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="res-date">Date</label>
+                                <input type="date" id="res-date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="res-time">Time</label>
+                                <select id="res-time" required>
+                                    <option value="">Select time</option>
+                                    <option>5:30 PM</option>
+                                    <option>6:00 PM</option>
+                                    <option>6:30 PM</option>
+                                    <option>7:00 PM</option>
+                                    <option>7:30 PM</option>
+                                    <option>8:00 PM</option>
+                                    <option>8:30 PM</option>
+                                    <option>9:00 PM</option>
+                                    <option>9:30 PM</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="res-guests">Guests</label>
+                                <select id="res-guests" required>
+                                    <option value="">Party size</option>
+                                    <option>1 Guest</option>
+                                    <option>2 Guests</option>
+                                    <option>3 Guests</option>
+                                    <option>4 Guests</option>
+                                    <option>5 Guests</option>
+                                    <option>6 Guests</option>
+                                    <option>7+ Guests</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="res-occasion">Occasion</label>
+                                <select id="res-occasion">
+                                    <option value="">Select occasion</option>
+                                    <option>Birthday</option>
+                                    <option>Anniversary</option>
+                                    <option>Date Night</option>
+                                    <option>Business Dinner</option>
+                                    <option>Celebration</option>
+                                    <option>Other</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="res-notes">Special Requests</label>
+                            <textarea id="res-notes" rows="3" placeholder="Dietary restrictions, seating preferences, etc."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full" id="submit-reservation">
+                            Confirm Reservation
+                        </button>
+                    </form>
+                    <div class="form-success" id="form-success" style="display:none;">
+                        <div class="success-icon">✓</div>
+                        <h3>Reservation Confirmed!</h3>
+                        <p>We've sent a confirmation to your email. We look forward to welcoming you.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#hero" class="nav-logo">
+                        <span class="logo-monogram"><span class="mono-r">R</span><span class="mono-t">T</span></span>
+                        <span class="logo-text"><span class="logo-accent">Rishi</span> & Trilok's</span>
+                    </a>
+                    <p>A culinary destination where fire meets flavor. Seasonal ingredients, open-flame mastery, unforgettable moments.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Instagram" class="social-link">IG</a>
+                        <a href="#" aria-label="Facebook" class="social-link">FB</a>
+                        <a href="#" aria-label="Twitter" class="social-link">TW</a>
+                    </div>
+                </div>
+                <div class="footer-links-col">
+                    <h4>Navigate</h4>
+                    <ul>
+                        <li><a href="#about">Our Story</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#ambiance">Ambiance</a></li>
+                        <li><a href="#reservations">Reservations</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-col">
+                    <h4>Visit Us</h4>
+                    <ul>
+                        <li>247 Oak Street</li>
+                        <li>Brooklyn, NY 11201</li>
+                        <li><a href="tel:+17185550142">(718) 555-0142</a></li>
+                        <li><a href="mailto:hello@rishiandtriloks.com">hello@rishiandtriloks.com</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-col">
+                    <h4>Hours</h4>
+                    <ul>
+                        <li>Tue – Thu: 5:30–10 PM</li>
+                        <li>Fri – Sat: 5:30–11 PM</li>
+                        <li>Sun: 5:00–9 PM</li>
+                        <li>Mon: Closed</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Rishi &amp; Trilok's Restaurant. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
